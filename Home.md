@@ -1,4 +1,3 @@
 # Welcome to the Exosphere wiki & Roadmap!
 
-## Roadmap can be found in the projects tab for now
-***
+![](http://2y2d.org/imgs/earth/atmo1a.png)
