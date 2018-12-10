@@ -1,4 +1,4 @@
 ***
-`(c) 2018 sineflex
+`(c) 2018 floprock
 All Rights reserved`
 
