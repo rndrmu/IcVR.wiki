@@ -1,5 +1,5 @@
 # Instructions
-1. Download the executable for your system (.exe for Windows, .AppImage for Linux, .app for MacOS)
+1. Download the executable for your system (.exe for Windows, .AppImage for Linux, .app/.dmg for MacOS)
 2.
     - Windows: Double-Click the Installer icon
       - Wait for the program to finish installing
