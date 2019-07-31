@@ -1,6 +1,5 @@
 > Supported Platforms:
-> + Windows
-> + Linux
+> + Webbrowser (Only Chromium-based Browsers & Firefox are tested)
 
 Latest Version:
-> 4.0.0-beta
+> 4.0
